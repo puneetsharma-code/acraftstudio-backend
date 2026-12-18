@@ -11,7 +11,7 @@ export const COOKIE_NAME = 'fc_token';
 export const cookieOptions = {
   httpOnly: true,
   secure: env.isProd,
-  sameSite: 'lax',
+  sameSite: env.isProd ? 'none' : 'lax',
   path: '/',
 };
 

@@ -10,8 +10,8 @@ export const COOKIE_NAME = 'fc_token';
 // Cookie without fixed expiration
 export const cookieOptions = {
   httpOnly: true,
-  secure: env.isProd,
-  sameSite: env.isProd ? 'none' : 'lax',
+  secure: true,
+  sameSite: 'none',
   path: '/',
 };
 
